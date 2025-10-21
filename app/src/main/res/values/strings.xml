@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="registration_title">Регистрация</string>
+    <string name="registration_subtitle">Введите ваше имя и
+выберите класс</string>
+</resources>
